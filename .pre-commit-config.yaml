@@ -10,28 +10,28 @@ repos:
 
       - id: ruff-formatter
         name: Ruff formatter
-        entry: bash -c "cd my_package_name && uv run ruff format ."
+        entry: uv run --directory my_package_name --group dev ruff format
         pass_filenames: false
         language: system
         stages: [pre-commit]
 
       - id: ruff-linter
         name: Ruff linter
-        entry: bash -c "cd my_package_name && uv run ruff check . --fix"
+        entry: uv run --directory my_package_name --group dev ruff check --fix
         pass_filenames: false
         language: system
         stages: [pre-commit]
 
-      - id: mypy-type-checker
-        name: Mypy type checker
-        entry: bash -c "cd my_package_name && uv run mypy . --strict"
+      - id: ruff-type-checker
+        name: Ruff type checker
+        entry: uv run --directory my_package_name --group dev ty check
         pass_filenames: false
         language: system
         stages: [pre-commit]
 
       - id: tests
         name: Tests
-        entry: bash -c "cd my_package_name && uv run pytest"
+        entry: uv run --directory my_package_name --group dev pytest
         pass_filenames: false
         language: system
         stages: [pre-push]

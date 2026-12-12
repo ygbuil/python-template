@@ -3,19 +3,19 @@ repos:
     hooks:
       - id: ruff-formatter
         name: Ruff formatter
-        entry: uv run ruff format .
+        entry: uv run ruff format
         pass_filenames: false
         language: system
         stages: [pre-commit]
       - id: ruff-linter
         name: Ruff linter
-        entry: uv run ruff check . --fix
+        entry: uv run ruff check --fix
         pass_filenames: false
         language: system
         stages: [pre-commit]
-      - id: mypy-type-checker
-        name: Mypy type checker
-        entry: uv run mypy . --strict
+      - id: ruff-type-checker
+        name: Ruff type checker
+        entry: uv run ty check
         pass_filenames: false
         language: system
         stages: [pre-commit]
