@@ -2,7 +2,7 @@
 
 import click
 
-from {{ cookiecutter.project_slug }} import cli
+from my_package_name import cli
 
 
 def _main() -> None:

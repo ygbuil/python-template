@@ -1,6 +1,6 @@
 """Module for testing main."""
 
-from {{ cookiecutter.project_slug }}.cli._say_hello import _say_hello
+from my_package_name.cli._say_hello import _say_hello
 
 
 def test_say_hello() -> None:

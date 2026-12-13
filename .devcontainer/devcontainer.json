@@ -3,7 +3,6 @@
     "build": {
         "dockerfile": "Dockerfile"
     },
-    "postCreateCommand": "sh .devcontainer/post-create.sh",
     "customizations": {
         "vscode": {
             "settings": {
@@ -23,5 +22,6 @@
                 "ms-toolsai.datawrangler"
             ]
         }
-    }
+    },
+    "postCreateCommand": "sh .devcontainer/post-create.sh"
 }

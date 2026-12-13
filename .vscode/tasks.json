@@ -2,11 +2,15 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "Compile cookiecutter template",
+            "label": "say_hello",
             "type": "shell",
             "command": "uv",
             "args": [
-                "run", "cookiecutter", "."
+                "run",
+                "my-package-name",
+                "say-hello",
+                "--name", "Llorenç",
+                "--surname", "Buil"
             ],
             "problemMatcher": []
         }
